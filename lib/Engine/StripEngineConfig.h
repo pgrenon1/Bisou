@@ -8,7 +8,7 @@ namespace StripEngineConfig
     template <uint8_t DataPin, EOrder ColorOrder>
     using LedChipset = WS2811<DataPin, ColorOrder>;
     constexpr uint8_t LedPin = 19;
-    constexpr uint16_t LedCount = 90;
+    constexpr uint16_t LedCount = 250;
     constexpr EOrder ColorOrder = RGB;
     // ADC1 input-only pin on common ESP32 DevKit boards; leave unconnected for
     // a noise-based seed. Change this if your board uses GPIO 34 for something else.
